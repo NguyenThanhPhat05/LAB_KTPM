@@ -33,8 +33,4 @@ Bài thực hành làm quen với kiểm thử đơn vị (Unit Test), thiết k
 2. Chọn **File → Open Project...**, mở `Lab01_JUnit` hoặc `Lab01_ThucHanh`.
 3. Chờ Maven tải xong thư viện (`junit-jupiter 6.1.1`).
 4. Chuột phải vào dự án → chọn **Test** (hoặc nhấn `Alt + F6`) để chạy toàn bộ test case.
-```[cite: 1, 3]
 
----
-
-*Lưu ý nhỏ:* Bạn chỉ cần chỉnh lại đúng tên file Word/Excel trong mục *Cấu trúc thư mục nộ
