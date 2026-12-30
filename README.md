@@ -1,4 +1,4 @@
-# LAB_KTPM – Kiểm thử phần mềm (SOF304)
+# LAB_KTPM – Kiểm thử phần mềm 
 
 Kho lưu trữ các bài thực hành (Lab) môn **Kiểm thử phần mềm**.
 
